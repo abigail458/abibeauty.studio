@@ -1,0 +1,34 @@
+<hr>
+
+
+<input 
+  type="text" 
+  placeholder="Añade aquí"
+  [(ngModel)]="productosnuevo" 
+  list="lista-maquillaje"
+>
+
+<button type="button" (click)="agregarProducto()">agrega</button>
+
+
+<datalist id="lista-maquillaje">
+    @for (item of productosnuevos; track item) {
+      <option [value]="item"></option>
+  }
+</datalist>
+<div>
+
+
+<div class="estudio-lista">
+  @for (item of productosElegidos; track item) {
+    <div class="tarjeta-item">
+      {{ item }}
+    </div>
+  } @empty {
+    <p class="mensaje-vacio">Tu canasta está esperando productos...</p>
+  }
+</div>
+    
+
+
+

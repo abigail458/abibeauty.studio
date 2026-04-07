@@ -1,0 +1,29 @@
+
+<div class="cabecera-principal">
+  <h1 class="beauty-title">Beauty studio</h1>
+  
+  <div class="contenedor-buscador">
+    <input type="text" 
+  [(ngModel)]="textoBusqueda" 
+  placeholder="Estoy buscando..."
+   class="input-busqueda">
+    <button class="boton-lupa">🔍</button>
+  </div>
+</div>
+
+<div class="contenedor-principal">
+  <div class="contenedor-banner">
+    <img src="beautystudio.png" alt="Banner">
+  </div>
+
+
+
+  <div class="seccion-productos">
+    <div class="tarjeta-producto" *ngFor="let producto of productosFiltrados">
+      <img [src]="producto.imagen" [alt]="producto.nombre" class="imagen-producto">
+      <p class="nombre-producto">{{ producto.nombre }}</p>
+      <p class="precio-producto">${{ producto.precio }}.00</p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+  </div>
+</div>

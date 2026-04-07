@@ -1,0 +1,107 @@
+.beauty-title {
+  font-family: 'Times New Roman', serif;
+  font-style: italic;
+  color: #ee7688;
+  font-size: 3rem;
+  text-align: center;
+  margin:  0;
+  display: block;
+}
+.contenedor-principal {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Evita que aparezca una barra de desplazamiento */
+}
+
+.contenedor-banner {
+  width: 100%;
+  line-height: 0; /* Quita un espacio en blanco que suele quedar abajo */
+}
+
+.contenedor-banner img {
+  width: 100%;      /* Obliga a la imagen a ocupar todo el ancho */
+  height: auto;     /* Mantiene la proporción para que no se vea aplastada */
+  display: block;   /* Quita espacios extra */
+}
+contenedor-buscador {
+  position: absolute;
+  top: 50%;             /* Mueve el buscador al centro vertical del padre */
+  transform: translateY(-50%); /* Ajuste fino para que el centro del buscador coincida con el del texto */
+  right: 50px;          /* Mantiene la distancia desde la derecha */
+  
+  /* Resto de tu código (display, background, etc.) se queda igual */
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 20px;
+  padding: 5px 15px;        /* Asegura que esté por encima de todo */
+}
+
+.cabecera-principal {
+  position: relative; /* ESTA SE QUEDA AQUÍ (Línea 42) */
+  width: 100%;
+  text-align: center;
+  padding: 40px 0;
+}
+
+
+.contenedor-buscador {
+  position: absolute;
+  top: 50%;             /* Se ubica a la mitad de la cabecera */
+  transform: translateY(-50%); /* Se centra perfectamente respecto al texto */
+  right: 50px;
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 20px;
+  padding: 5px 15px;
+  z-index: 10; /* Para que siempre esté por encima */
+}
+
+.input-busqueda {
+  border: none;
+  background: transparent;
+  outline: none;
+  padding: 5px;
+  font-size: 14px;
+  width: 150px;
+}
+
+.boton-lupa {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+/* Contenedor que agrupa todos los productos */
+.seccion-productos {
+  display: flex;
+  flex-wrap: wrap; /* Permite que los productos bajen si no hay espacio */
+  justify-content: center;
+  gap: 25px; /* Espacio entre cada tarjeta */
+  padding: 40px 20px;
+}
+
+/* Estilo de cada tarjeta individual */
+.tarjeta-producto {
+  background-color: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  padding: 15px;
+  width: 200px; /* Ancho fijo para que todas sean iguales */
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-5px); /* Efecto de elevación al pasar el mouse */
+}
+
+/* Controlar el tamaño de las fotos de maquillaje */
+.imagen-producto {
+  width: 100%;
+  height: 180px; /* Altura fija para que todas las fotos se alineen */
+  object-fit: contain; /* Evita que la imagen se deforme o se estire */
+  margin-bottom: 15px;
+}
